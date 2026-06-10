@@ -108,7 +108,6 @@ Inventories conducted by **Jacobo F. Oduber**, with support from:
 - **Armando Curet** — Geologist
 - **Olinda Rasmijn** — STIMARUBA
 - **Greg Peterson** — Aruba Birdlife Conservation
-- Staff of **Parke Nacional Arikok**
 - Staff of **Aruba Conservation Foundation (ACF)**
 
 ---
